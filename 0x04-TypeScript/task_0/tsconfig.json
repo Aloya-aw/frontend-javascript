@@ -1,0 +1,19 @@
+{
+    "compilerOptions": {
+      "target": "es5",
+      "module": "es6",
+      "outDir": "./dist",
+      "rootDir": "./js",
+      "strict": true,
+      "esModuleInterop": true,
+      "skipLibCheck": true,
+      "moduleResolution": "node",
+      "lib": ["dom", "es2015"],
+      "allowJs": false,
+  
+      "types": []  // <<< prevent loading any @types from node_modules
+    },
+    "include": ["js/**/*.ts"],
+    "exclude": ["node_modules", "dist", "**/*.test.ts"]
+  }
+  
